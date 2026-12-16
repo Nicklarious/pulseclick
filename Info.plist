@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>PulseClick</string>
+	<key>CFBundleExecutable</key>
+	<string>PulseClick</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.pulseclick.app</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>PulseClick</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSSupportsAutomaticGraphicsSwitching</key>
+	<true/>
+	<!-- Privacy purpose strings. Without these, macOS ignores the TCC
+	     request and PulseClick never appears in System Settings. -->
+	<key>NSAccessibilityUsageDescription</key>
+	<string>PulseClick wants to control your computer so it can click the mouse for you.</string>
+	<key>NSInputMonitoringUsageDescription</key>
+	<string>PulseClick listens for the Fn key and a double-press of U so you can stop or start clicking even when another app is focused.</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>PulseClick needs to send events to other apps so it can click on screen.</string>
+</dict>
+</plist>
